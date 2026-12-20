@@ -1,0 +1,238 @@
+{
+  "updated": "2026-12-20",
+  "items": {
+    "a_hba1c": {
+      "smartlab": "код 8001",
+      "synevo": "код 1080",
+      "dila": "код 87",
+      "intl": "HbA1c (Glycated Hemoglobin)",
+      "prep": "Можно не строго натощак"
+    },
+    "a_insulin": {
+      "smartlab": "код 1502",
+      "synevo": "код 1019",
+      "dila": "код 84",
+      "intl": "Fasting Insulin",
+      "prep": "Натощак 8–12 ч"
+    },
+    "a_biliDir": {
+      "smartlab": "код 8011",
+      "synevo": "пакет 1090 (фракційно)",
+      "dila": "код 236",
+      "intl": "Direct Bilirubin",
+      "prep": "Утром натощак"
+    },
+    "a_cholestasis": {
+      "smartlab": "ГГТ 8012, ЛФ 8030 · Комплекс №77",
+      "synevo": "ГГТ 1051, ЛФ 1068",
+      "dila": "ГГТ 241, ЛФ 240",
+      "intl": "GGT + ALP (Cholestasis Panel)",
+      "prep": "Натощак, без алкоголя 48 ч"
+    },
+    "a_liverIdx": {
+      "smartlab": "ОАК 9028, Альбумін 8003",
+      "synevo": "ОАК 4018, Альбумін 1043",
+      "dila": "ОАК 20518, Альбумін 255",
+      "intl": "CBC (Platelets) + Albumin",
+      "prep": "Утром натощак"
+    },
+    "a_crp": {
+      "smartlab": "код 8025",
+      "synevo": "код 1064",
+      "dila": "код 124",
+      "intl": "CRP / hs-CRP",
+      "prep": "Вне острой простуды"
+    },
+    "a_tsat": {
+      "smartlab": "Залізо 8014, Трансферин 8027",
+      "synevo": "Залізо 1052, Трансферин 1084",
+      "dila": "Залізо 266, Трансферин 290",
+      "intl": "Serum Iron + Transferrin (TSAT)",
+      "prep": "Строго утром натощак, без препаратов Fe"
+    },
+    "a_ferritin": {
+      "smartlab": "код 8201",
+      "synevo": "код 1085",
+      "dila": "код 286",
+      "intl": "Ferritin",
+      "prep": "Утром натощак"
+    },
+    "a_b12b9": {
+      "smartlab": "B12 8202, Фолат (B9) 8203",
+      "synevo": "B12 1083, Фолат (B9) 1086",
+      "dila": "B12 288, Фолат (B9) 287",
+      "intl": "Vitamin B12 + Folate (B9)",
+      "prep": "Натощак, отмена B-витаминов за 2–3 дня"
+    },
+    "a_hcy": {
+      "smartlab": "код 8074",
+      "synevo": "код 9003",
+      "dila": "код 120",
+      "intl": "Homocysteine (Plasma)",
+      "prep": "Строго натощак 8–12 ч"
+    },
+    "a_thyroid": {
+      "smartlab": "T4 вільн. 1105, АТ-ТПО 1107",
+      "synevo": "T4 вільн. 1005, АТ-ТПО 1001",
+      "dila": "T4 вільн. 50, АТ-ТПО 51",
+      "intl": "Free T4 + Anti-TPO",
+      "prep": "До приёма левотироксина"
+    },
+    "a_ft3": {
+      "smartlab": "код 1103",
+      "synevo": "код 1007",
+      "dila": "код 49",
+      "intl": "Free T3",
+      "prep": "Утром натощак"
+    },
+    "a_lipids": {
+      "smartlab": "АпоB 5069, Лп(а) 5040",
+      "synevo": "АпоB 1122, Лп(а) 9203",
+      "dila": "АпоB 274, Лп(а) 515",
+      "intl": "ApoB + Lipoprotein(a)",
+      "prep": "Натощак 10–12 ч"
+    },
+    "a_albCa": {
+      "smartlab": "код 8003",
+      "synevo": "код 1043",
+      "dila": "код 255",
+      "intl": "Serum Albumin",
+      "prep": "Утром натощак"
+    },
+    "a_creat": {
+      "smartlab": "код 8017",
+      "synevo": "код 1055",
+      "dila": "код 248",
+      "intl": "Serum Creatinine (eGFR)",
+      "prep": "Без тяжёлых тренировок и креатина за 24 ч"
+    },
+    "a_dao": {
+      "smartlab": "код 2279",
+      "synevo": "код 9304",
+      "dila": "код 4202",
+      "intl": "Diamine Oxidase (DAO) Activity",
+      "prep": "Утром натощак"
+    },
+    "a_vitd": {
+      "smartlab": "код 20269",
+      "synevo": "код 1228",
+      "dila": "код 2707",
+      "intl": "25-Hydroxy Vitamin D",
+      "prep": "Отмена высоких доз D за 2–3 дня"
+    },
+    "a_ecgElec": {
+      "smartlab": "Калій 8092, Магній 8021, Кальцій 8016",
+      "synevo": "Калій 1053, Магній 1058, Кальцій 1054",
+      "dila": "Калій 259, Магній 267, Кальцій 99",
+      "intl": "Electrolytes (K, Mg, Ca)",
+      "prep": "Утром натощак"
+    },
+    "a_ecgHr": {
+      "smartlab": "ТТГ 1101, Феритин 8201",
+      "synevo": "ТТГ 1004, Феритин 1085",
+      "dila": "ТТГ 48, Феритин 286",
+      "intl": "TSH + Ferritin",
+      "prep": "Утром натощак"
+    },
+    "med_metf_b12": {
+      "smartlab": "B12 8202, Гомоцистеїн 8074",
+      "synevo": "B12 1083, Гомоцистеїн 9003",
+      "dila": "B12 288, Гомоцистеїн 120",
+      "intl": "Vitamin B12 + Homocysteine",
+      "prep": "Натощак 8–12 ч"
+    },
+    "med_metf_creat": {
+      "smartlab": "код 8017",
+      "synevo": "код 1055",
+      "dila": "код 248",
+      "intl": "Serum Creatinine (eGFR)",
+      "prep": "Утром натощак"
+    },
+    "med_valp_lab": {
+      "smartlab": "АЛТ 8002, АСТ 8007, ОАК 9028",
+      "synevo": "АЛТ 1042, АСТ 1046, ОАК 4018",
+      "dila": "АЛТ 238, АСТ 239, ОАК 20518",
+      "intl": "ALT + AST + CBC (Platelets)",
+      "prep": "Утром натощак"
+    },
+    "med_ecg_pq": {
+      "smartlab": "ЕКГ (12 відведень)",
+      "synevo": "ЕКГ у клініці",
+      "dila": "ЕКГ у клініці",
+      "intl": "12-Lead Resting ECG (PQ/PR)",
+      "prep": "В покое, без кофе за 2 ч"
+    },
+    "h_pth": {
+      "smartlab": "ПТГ 1109, Фосфор 8031",
+      "synevo": "ПТГ 1717, Фосфор 1066",
+      "dila": "ПТГ 56, Фосфор 102",
+      "intl": "PTH (Intact) + Phosphorus",
+      "prep": "Утром натощак"
+    },
+    "h_antiTg": {
+      "smartlab": "код 1106",
+      "synevo": "код 1002",
+      "dila": "код 53",
+      "intl": "Anti-Thyroglobulin (Anti-TG)",
+      "prep": "Утром натощак"
+    },
+    "h_prlTsh": {
+      "smartlab": "код 1101",
+      "synevo": "код 1004",
+      "dila": "код 48",
+      "intl": "TSH",
+      "prep": "Утром натощак"
+    },
+    "h_arrPair": {
+      "smartlab": "Альдостерон 1203, Ренін 1204 · АРС 4505",
+      "synevo": "Альдостерон 9004, Ренін 9007 · АРС 2450",
+      "dila": "Альдостерон 76, Ренін 78 · АРС 20642",
+      "intl": "Aldosterone / Renin Ratio (ARR)",
+      "prep": "Утром, с учётом схемы от АД"
+    },
+    "aa_panel": {
+      "smartlab": "код 20008 (плазма) / код 20006 (сироватка)",
+      "synevo": "пакет №9759 (29 амінокислот)",
+      "dila": "Скринінг амінокислот",
+      "intl": "Plasma Amino Acids Panel (HPLC/MS)",
+      "prep": "Натощак 8–12 ч, плазма — в центральном отделении"
+    }
+  },
+  "_synevo_atoms": {
+    "hba1c": "1080",
+    "insulin": "1019",
+    "ggt": "1051",
+    "alp": "1068",
+    "cbc": "4018",
+    "albumin": "1043",
+    "crp": "1064",
+    "iron": "1052",
+    "transferrin": "1084",
+    "ferritin": "1085",
+    "b12": "1083",
+    "folate": "1086",
+    "hcy": "9003",
+    "ft4": "1005",
+    "ft3": "1007",
+    "anti_tpo": "1001",
+    "anti_tg": "1002",
+    "tsh": "1004",
+    "apob": "1122",
+    "lpa": "9203",
+    "creat": "1055",
+    "dao": "9304",
+    "vitd": "1228",
+    "k": "1053",
+    "mg": "1058",
+    "ca": "1054",
+    "alt": "1042",
+    "ast": "1046",
+    "pth": "1717",
+    "phosphorus": "1066",
+    "aldosterone": "9004",
+    "renin": "9007",
+    "arr_ratio": "2450",
+    "aa_synevo_pkg": "9759",
+    "bili_frac": "1090"
+  }
+}
